@@ -33,7 +33,7 @@ Material:
     - _AdditionalLightAttenThreshold: 0
     - _AdditionalLightLocalityPower: 1
     - _AdditionalLightsFogIntensity: 0.56
-    - _DensityMultiplier: 0.44
+    - _DensityMultiplier: 0.25
     - _DensityThreshold: 0.082
     - _FogHeight: 90
     - _FogHeightFalloff: 477
@@ -69,7 +69,7 @@ Material:
     - _MaxSteps: 12.2
     - _NoiseOffset: 2
     - _NoiseTiling: 15
-    - _StepSize: 2
+    - _StepSize: 1
     - _SunFogDirectionIntensity: 1.25
     - _SunFogDirectionPower: 4.1
     - _SunFogDirectionThreshold: 0.802
